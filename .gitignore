@@ -1,0 +1,10 @@
+# Ignore compiled Java files
+*.class
+
+# Ignore IDE files
+.settings/
+.project
+.classpath
+
+# Ignore temporary files
+*.log
